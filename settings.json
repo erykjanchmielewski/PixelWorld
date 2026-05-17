@@ -1,0 +1,25 @@
+{
+  "music_vol": 0.703125,
+  "sound_vol": 1.0,
+  "show_fps": true,
+  "show_coords": true,
+  "bindings": {
+    "move_up": 119,
+    "move_down": 115,
+    "move_left": 97,
+    "move_right": 100,
+    "inventory": 101,
+    "use_item": 102,
+    "drop_item": 113,
+    "debug_menu": 98,
+    "hotbar_1": 49,
+    "hotbar_2": 50,
+    "hotbar_3": 51,
+    "hotbar_4": 52,
+    "hotbar_5": 53,
+    "hotbar_6": 54,
+    "hotbar_7": 55,
+    "hotbar_8": 56,
+    "hotbar_9": 57
+  }
+}
